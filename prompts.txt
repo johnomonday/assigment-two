@@ -1,0 +1,77 @@
+Hello Chatgpt, I am new to programming and I want you to build me a landing page for my personal portfolio website which should fully responsive with the following prompts using html and vanilla css framework only using black, white and gold colors. More so, I want comments in all:
+
+Prompt 1: 
+The heading should have a logo with the initials JOM (John Ojonugwa Monday) on the left hand and a nav bar with Home, About, Products, Portfolio and contact centered and a call to action button tagged Let's Talk on the right hand side, the background color should be white with black font color, style the CTA button to be rounded and add a hover effect on the nav bar and the CTA button. i need a mobile hamburger to control the responsiveness The header should be sticky. the heading should be linked to each of the section with home linked to the hero section. 
+The body background should be black with different shades of black for the sections with white font. 
+
+Prompt 2: 
+The hero section should have a background image of John on his workspace (you are free to use random image), with a write up on my journey so far with Turing Tech LLC on my courses: HTML, CSS TAILWIND, NLP and JavaScript A call to action button tagged Learn More 
+
+prompt 3: 
+On the About section, i want two cards with the one on the left hand to contain about my work as an aspiring Full stack developer and An AI engineer, the second card should have my profile picture and contain a clickable button tagged download CV/Resume. The display should be a flex.
+
+Prompt 4: 
+The product section should contain 4 grid cards of projects i have completed during the course of my training at Turing Tech LLC, This cards should have a brief description of the projects and what the project intend to solve, you're free to use random images for the cards.
+
+Prompt 5: 
+The Portfolio section should have a brief history of my training session with Turing Tech LLC siting my classes in HTML, CSS, TAILWIND and AI NLP A button with a caption download CV/Resume 
+
+prompt 6: In the contact section, build me a simple contact form using a flex with two cards, on the left, the social media links and on the right the form. the form should have labels, placeholders and inputs: Your name, email address, phone number and message.
+
+Prompt 7: 
+The footer section should have a copy right 2026, a link to my social medial pages: linkedin, github email., with my logo on the left hand and the copyright in the middle and social medial page on the right. the footer should be sticky
+
+
+ASSIGNMENT 2 — DEWEY CLASSIFICATION DOCUMENTATION
+1.0 Landing Page
+
+1.1 Menu Section
+1.1.1 Company Logo
+1.1.2 Navigation Menu
+1.1.2.1 Home
+1.1.2.2 About
+1.1.2.3 product
+1.1.2.4 Portfolio
+1.1.2.5 contact
+1.1.3 CTA
+
+1.2 Hero section
+1.2.1 background image
+1.2.2 heading
+1.2.3 a brief background
+1.2.3 overlay effect
+1.2.4 CTA
+
+1.3 About page
+1.3.1 heading
+1.3.2.1 Fullstack background
+1.3.2.2 Ai background
+1.3.2 profile picture
+1.3.2.1 link to my CV/Resume
+
+
+1.4 project cards
+1.4.1 Business landing page
+1.4.1.1 my tailwind css project
+1.4.1 landing page for a jamb simulating website
+1.4.1.1 built using the knowledge of vibe coding/engineering
+1.4.2 Jamb simulsting site
+1.4.2.1 designed to assist students in preparing for exams
+1,4.3 An italian restaurant
+1.4.3.1 designed to help food lover eat nice meal
+1.4.4 News website
+1.4.4.1 It is designed to provide current news update
+
+1.5 portfolio journey
+1.5.1 a brief history of my journey at Turing Tech LLC
+1.5.2 a downloadable button to my CV/Resume
+
+1.6 contact us page
+1.6.1 social media links
+1.6.2 contact form
+
+1.7 the footer 
+1.7.1 the logo on footer
+1.7.2 the copy right note
+1.7.3 the social media links
+

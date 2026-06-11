@@ -1,0 +1,52 @@
+ASSIGNMENT 2 — DEWEY CLASSIFICATION DOCUMENTATION
+1.0 Landing Page
+
+1.1 Menu Section
+1.1.1 Company Logo
+1.1.2 Navigation Menu
+1.1.2.1 Home
+1.1.2.2 About
+1.1.2.3 product
+1.1.2.4 Portfolio
+1.1.2.5 contact
+1.1.3 CTA
+
+1.2 Hero section
+1.2.1 background image
+1.2.2 heading
+1.2.3 a brief background
+1.2.3 overlay effect
+1.2.4 CTA
+
+1.3 About page
+1.3.1 heading
+1.3.2.1 Fullstack background
+1.3.2.2 Ai background
+1.3.2 profile picture
+1.3.2.1 link to my CV/Resume
+
+
+1.4 project cards
+1.4.1 Business landing page
+1.4.1.1 my tailwind css project
+1.4.1 landing page for a jamb simulating website
+1.4.1.1 built using the knowledge of vibe coding/engineering
+1.4.2 Jamb simulsting site
+1.4.2.1 designed to assist students in preparing for exams
+1,4.3 An italian restaurant
+1.4.3.1 designed to help food lover eat nice meal
+1.4.4 News website
+1.4.4.1 It is designed to provide current news update
+
+1.5 portfolio journey
+1.5.1 a brief history of my journey at Turing Tech LLC
+1.5.2 a downloadable button to my CV/Resume
+
+1.6 contact us page
+1.6.1 social media links
+1.6.2 contact form
+
+1.7 the footer 
+1.7.1 the logo on footer
+1.7.2 the copy right note
+1.7.3 the social media links
